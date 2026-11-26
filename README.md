@@ -5,7 +5,7 @@ Saya pelajar kelas 12 **RPL (Rekayasa Perangkat Lunak)** di **SMK Negeri 2 Tebin
 
 <p align="left">
   <a href="mailto:azzlanshah99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://id.linkedin.com/in/azzlanshah-damanik-3450b4383"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://id.linkedin.com/in/azzlanshah-damanik"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/4zzlanshah"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
